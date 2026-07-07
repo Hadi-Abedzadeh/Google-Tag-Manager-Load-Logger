@@ -1,8 +1,8 @@
 <?php
 
-namespace Farabi\GtmLoadLogger\Http\Controllers;
+namespace HadiAbedzadeh\GtmLoadLogger\Http\Controllers;
 
-use Farabi\GtmLoadLogger\Models\GtmLoadLog;
+use HadiAbedzadeh\GtmLoadLogger\Models\GtmLoadLog;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 use Illuminate\Routing\Controller;

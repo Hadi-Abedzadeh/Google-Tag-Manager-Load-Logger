@@ -1,5 +1,5 @@
 {
-    "name": "farabi/laravel-gtm-load-logger",
+    "name": "hadiabedzadeh/laravel-gtm-load-logger",
     "description": "Log the real loading status of Google Tag Manager directly into your Laravel database.",
     "type": "library",
     "license": "MIT",
@@ -14,8 +14,7 @@
     ],
     "authors": [
         {
-            "name": "Farabi",
-            "email": "farabichatgpt@gmail.com"
+            "name": "Hadi Abedzadeh"
         }
     ],
     "require": {
@@ -27,13 +26,13 @@
     },
     "autoload": {
         "psr-4": {
-            "Farabi\\GtmLoadLogger\\": "src/"
+            "HadiAbedzadeh\\GtmLoadLogger\\": "src/"
         }
     },
     "extra": {
         "laravel": {
             "providers": [
-                "Farabi\\GtmLoadLogger\\GtmLoadLoggerServiceProvider"
+                "HadiAbedzadeh\\GtmLoadLogger\\GtmLoadLoggerServiceProvider"
             ]
         }
     },

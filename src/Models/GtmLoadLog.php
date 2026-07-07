@@ -1,6 +1,6 @@
 <?php
 
-namespace Farabi\GtmLoadLogger\Models;
+namespace HadiAbedzadeh\GtmLoadLogger\Models;
 
 use Illuminate\Database\Eloquent\Model;
 
